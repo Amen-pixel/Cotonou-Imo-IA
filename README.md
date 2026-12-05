@@ -1,7 +1,7 @@
 
 # 🏠 Cotonou Immo AI 🇧🇯
 
-## Application de Machine Learning pour l'estimation des prix immobiliers à Cotonou, intégrant un modèle Random Forest, une API FastAPI et une interface interactive Streamlit. 
+## Application de Machine Learning pour l'estimation des prix immobiliers à Cotonou, intégrant un modèle Random Forest, une API FastAPI et une interface interactive Streamlit.  
 ## Lien de l'appli : https://cotonou-immo-ia.onrender.com/
 ## 📌 Table des matières
 ### 1. Présentation du projet
